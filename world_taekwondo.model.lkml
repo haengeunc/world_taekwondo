@@ -3,6 +3,7 @@ connection: "sample_bigquery_connection"
 # Include views and dashboards
 include: "/views/*.view.lkml"
 include: "/dashboards/*.dashboard.lookml"
+include: "/agents/taekwondo_dashboard_agent.agent.lkml"
 
 label: "World Taekwondo Analytics"
 
